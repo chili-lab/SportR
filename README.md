@@ -2,6 +2,10 @@
 
 Official repository for the ICLR 2026 paper: **"SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports"**.
 
+[![ArXiv](https://img.shields.io/badge/arXiv-paper-red)](https://arxiv.org/abs/2511.06499)
+
+
+![paper](Image/overview.png)
 
 ## 🚀 News
 * **[2026.03]** 🎉 **SportR has been accepted to ICLR 2026!** We are currently finalizing the dataset for public release.
