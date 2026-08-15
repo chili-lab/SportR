@@ -18,7 +18,7 @@ Official repository for the ICLR 2026 paper: **"SportR: A Benchmark for Multimod
 
 ### Key Features:
 * **Multi-Modal:** 4,789 images (SportsImage) and 2,052 videos (SportsVideo) with over 20,000 question-answer pairs. 
-* **Complex Reasoning:** 6,841 high-quality, human-authored **Chain-of-Thought (CoT)** annotations.
+* **Complex Reasoning:** 6,841 high-quality, human-authored rationale annotations.
 * **Fine-grained Grounding:** bounding box annotations for Images.
 * **Diverse Sports:** Comprehensive coverage across multiple sporting disciplines and infraction types.
 
