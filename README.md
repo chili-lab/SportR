@@ -3,6 +3,7 @@
 Official repository for the ICLR 2026 paper: **"SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports"**.
 
 [![ArXiv](https://img.shields.io/badge/arXiv-paper-red)](https://arxiv.org/abs/2511.06499)
+[![HuggingFace](https://img.shields.io/badge/🤗%20Dataset-SportR-yellow)](https://huggingface.co/datasets/haotianxia/SportR)
 
 
 ![paper](Image/overview.png)
@@ -27,11 +28,8 @@ Official repository for the ICLR 2026 paper: **"SportR: A Benchmark for Multimod
 
 We are releasing the benchmark in stages:
 
-- [x] **Phase 1 (Now):** Project page launch.
-- [ ] **Phase 2 (Before Late April 2026):** Full Release of all 4,789 images and 2,052 videos.
-
-> [!IMPORTANT]
-> The full dataset will be available **before the ICLR 2026 conference presentation**. We hope to release it as soon as possible!
+- [x] **Phase 1:** Project page launch.
+- [x] **Phase 2:** Dataset released — QA + CoT annotations in [`annotations/`](annotations/); images & videos available on [🤗 Hugging Face](https://huggingface.co/datasets/haotianxia/SportR).
 ---
 
 ## 📜 Citation
